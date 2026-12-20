@@ -1,3 +1,4 @@
+
 // Keep the navigation in sync with the section being read.
 const navigationLinks = [...document.querySelectorAll('.topbar nav a')];
 const navigationSections = navigationLinks
@@ -11,7 +12,10 @@ function updateNavigation() {
     if (section.getBoundingClientRect().top <= readingLine) currentSection = section;
   }
   if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
-    currentSection = navigationSections.at(-1);
+    // The final sections can share a scroll position on tall displays.
+    const target = navigationSections.find(section => section.id === location.hash.slice(1));
+    currentSection = target && target.getBoundingClientRect().top >= readingLine - 75
+      ? target : navigationSections.at(-1);
   }
   navigationLinks.forEach(link => {
     const active = currentSection?.id === link.hash.slice(1);
@@ -31,6 +35,7 @@ function scheduleNavigationUpdate() {
 }
 window.addEventListener('scroll', scheduleNavigationUpdate, { passive: true });
 window.addEventListener('resize', scheduleNavigationUpdate);
+window.addEventListener('hashchange', scheduleNavigationUpdate);
 window.addEventListener('load', updateNavigation);
 updateNavigation();
 
@@ -47,6 +52,11 @@ function selectPublicationTab(activeTab) {
   });
   const activePanelId = activeTab.getAttribute('aria-controls');
   publicationPanels.forEach(panel => { panel.hidden = panel.id !== activePanelId; });
+  if (publicationTablist.scrollWidth > publicationTablist.clientWidth) {
+    const tab = activeTab.getBoundingClientRect();
+    const list = publicationTablist.getBoundingClientRect();
+    publicationTablist.scrollLeft += tab.left - list.left + (tab.width - list.width) / 2;
+  }
   scheduleNavigationUpdate();
 }
 

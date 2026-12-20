@@ -5,21 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Personal academic homepage of Ziyun Zeng." />
   <title>Ziyun Zeng — Academic Homepage</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="icon-paper" viewBox="0 0 24 24">
+      <path d="M6 2h8l5 5v15H5V2h1Zm8 0v6h5M9 12h6m-6 4h5"/>
+    </symbol>
+    <symbol id="icon-project" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/>
+    </symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24">
+      <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/>
+    </symbol>
+    <symbol id="icon-data" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 4 16 4 16 0v-13M4 12c0 4 16 4 16 0"/>
+    </symbol>
+    <symbol id="icon-weights" viewBox="0 0 24 24">
+      <path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/>
+    </symbol>
+  </svg>
   <header class="topbar">
-    <nav aria-label="Main navigation"><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a></nav>
+    <nav aria-label="Main navigation">
+      <a href="#top">About</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#service">Service</a>
+    </nav>
   </header>
   <main id="top">
     <section class="intro section" aria-labelledby="profile-name">
       <div class="intro-copy">
         <h1 id="profile-name">Ziyun Zeng</h1>
-        <p class="bio">Second-year Ph.D. student in the <a href="https://www.cs.rochester.edu/u/jluo/">VIStA Lab</a> at the <a href="https://www.rochester.edu/">University of Rochester</a>, advised by Albert Arendt Hopeman Professor <a href="https://www.cs.rochester.edu/u/jluo/">Jiebo Luo</a>.</p>
-        <p class="research-focus">My research focuses on <a href="#publications" data-publication-tab="tab-agents"><strong>Multimodal Agent</strong></a> and <a href="#publications" data-publication-tab="tab-generation"><strong>Visual Generation</strong></a>.</p>
+        <p class="bio">I’m a second-year Ph.D. student in the <a href="https://www.cs.rochester.edu/u/jluo/">VIStA Lab</a> at the <a href="https://www.rochester.edu/">University of Rochester</a>, advised by Albert Arendt Hopeman Professor <a href="https://www.cs.rochester.edu/u/jluo/">Jiebo Luo</a>.</p>
+        <p class="research-focus">I currently focus on <a href="#publications" data-publication-tab="tab-agents"><strong>Multimodal Agents</strong></a> for <a href="#publications" data-publication-tab="tab-generation"><strong>Video Generation &amp; Editing</strong></a>.</p>
         <div class="links" aria-label="Contact and academic profiles">
           <a class="social-button" href="https://scholar.google.com/citations?user=b2DIlscAAAAJ&amp;hl=en">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 12v5c3 2 7 2 10 0v-5M21 9v7"/></svg>
@@ -42,45 +63,96 @@
         <span class="sr-only" id="portrait-status" role="status">Portrait 1 of 3</span>
       </div>
     </section>
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="section-title"><h2 id="research-title">Research Overview</h2></div>
+      <p class="research-goal">My goal is to build multimodal agents that let people create and edit videos by describing what they want.</p>
+      <figure class="research-figure">
+        <div class="agent-diagram">
+          <picture>
+            <source media="(max-width: 760px)" srcset="assets/lake.svg#compact" />
+            <img src="assets/lake.svg" width="1060" height="180" alt="An example edit changes a lake from sunrise to night while preserving the sailboat and mountains." />
+          </picture>
+          <div class="agent-loop">
+            <h3>Agentic Video Generation &amp; Editing</h3>
+            <div class="agent-cycle">
+              <div class="agent-steps">
+                <span>Plan</span>
+                <span>Generate</span>
+                <span>Evaluate</span>
+              </div>
+              <div class="agent-feedback">Refine with feedback</div>
+            </div>
+          </div>
+        </div>
+      </figure>
+    </section>
+    <section class="section split-section" id="experience">
+      <div class="section-title"><h2>Experience</h2></div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="item-media"><img class="logo-square logo-meta" src="assets/meta.svg" alt="Meta logo" width="290" height="191" loading="lazy" decoding="async" /></div>
+          <div>
+            <h3><a href="https://meta.com/">Meta</a></h3>
+            <p>Research Intern · New York, NY, US</p>
+            <time>Nov 2026 — Present</time>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="item-media"><img class="logo-square logo-mit-ibm" src="assets/mit-ibm-computing.png" alt="MIT-IBM Computing Research Lab logo" width="400" height="400" /></div>
+          <div>
+            <h3><a href="https://mitibm.mit.edu/">MIT-IBM Computing Research Lab</a></h3>
+            <p>Research Intern · Cambridge, MA, US</p>
+            <time>May 2026 — Aug 2026</time>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="item-media"><img class="logo-square logo-hidream" src="assets/hidream.png" alt="HiDream.ai logo" width="200" height="200" loading="lazy" decoding="async" /></div>
+          <div>
+            <h3><a href="https://www.hidream.ai/">HiDream.ai</a></h3>
+            <p>Research Intern · Shanghai, CN</p>
+            <time>May 2025 — Aug 2025</time>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="section content-section" id="publications">
       <div class="section-title publications-heading">
         <h2>Selected Publications</h2>
-        <a class="all-publications" href="https://scholar.google.com/citations?user=b2DIlscAAAAJ&amp;hl=en" aria-label="All publications on Google Scholar">All</a>
+        <a class="all-publications" href="https://scholar.google.com/citations?user=b2DIlscAAAAJ&amp;hl=en" aria-label="All publications on Google Scholar">View all <span aria-hidden="true">↗</span></a>
       </div>
       <div class="publication-tabs" role="tablist" aria-label="Publication categories" hidden>
         <button type="button" id="tab-selected" role="tab" aria-selected="true" aria-controls="publications-selected" tabindex="0">Selected</button>
-        <button type="button" id="tab-agents" role="tab" aria-selected="false" aria-controls="publications-agents" tabindex="-1">Multimodal Agents</button>
         <button type="button" id="tab-generation" role="tab" aria-selected="false" aria-controls="publications-generation" tabindex="-1">Visual Generation &amp; Editing</button>
+        <button type="button" id="tab-agents" role="tab" aria-selected="false" aria-controls="publications-agents" tabindex="-1">Multimodal Agents</button>
         <button type="button" id="tab-understanding" role="tab" aria-selected="false" aria-controls="publications-understanding" tabindex="-1">Visual Perception &amp; Reasoning</button>
-        <button type="button" id="tab-medical" role="tab" aria-selected="false" aria-controls="publications-medical" tabindex="-1">Medical AI</button>
+        <button type="button" id="tab-medical" role="tab" aria-selected="false" aria-controls="publications-medical" tabindex="-1">AI for Healthcare</button>
       </div>
       <div class="publication-panel" id="publications-selected" role="tabpanel" aria-labelledby="tab-selected" tabindex="0">
         <div class="publication-list">
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/videoargus_teaser.png" width="3001" height="2010" alt="VideoArgus teaser" /></div><div class="pub-info"><div class="pub-venue accepted">AAAI 2027</div><h3><a href="https://arxiv.org/abs/2608.05485">VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Zixuan Wang,</span> <span class="author">Yongsheng Yu,</span> <span class="author">Hang Hua,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">AAAI Conference on Artificial Intelligence (AAAI), 2027</p><div class="pub-links"><a href="https://arxiv.org/pdf/2608.05485"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://zzzmyyzeng.github.io/VideoArgus/"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a><a href="https://github.com/zzzmyyzeng/VideoArgus"><svg aria-hidden="true"><use href="#icon-code"/></svg>Code</a><a href="https://huggingface.co/datasets/zengziyun/VideoArgusBench"><svg aria-hidden="true"><use href="#icon-data"/></svg>Benchmark</a></div></div></article>
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/aurora_teaser.gif" width="480" height="252" alt="Aurora teaser" /></div><div class="pub-info"><div class="pub-venue accepted">NeurIPS 2026</div><h3><a href="https://arxiv.org/abs/2605.18748">Aurora: Unified Video Editing with a Tool-Using Agent</a></h3><p class="pub-authors"><span class="author">Yongsheng Yu*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Zhiyuan Xiao,</span> <span class="author">Zhenghong Zhou,</span> <span class="author">Hang Hua,</span> <span class="author">Wei Xiong,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Advances in Neural Information Processing Systems (NeurIPS), 2026</p><div class="pub-links"><a href="https://arxiv.org/pdf/2605.18748"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://yeates.github.io/Aurora-Page"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a><a href="https://github.com/yeates/Aurora"><svg aria-hidden="true"><use href="#icon-code"/></svg>Code</a><a href="https://huggingface.co/yeates/aurora-weights"><svg aria-hidden="true"><use href="#icon-weights"/></svg>Weights</a><a href="https://huggingface.co/datasets/yeates/aurora-training-data"><svg aria-hidden="true"><use href="#icon-data"/></svg>Dataset</a></div></div></article>
       <article class="publication">
-        <div class="pub-media"><img loading="lazy" decoding="async" src="assets/epicon_framework.png" alt="EpiCon framework for collective agent learning through co-evolving multimodal memory" /></div>
+        <div class="pub-media"><img loading="lazy" decoding="async" src="assets/epicon_framework.png" width="4056" height="1959" alt="EpiCon framework for collective agent learning through co-evolving multimodal memory" /></div>
         <div class="pub-info">
           <div class="pub-venue preprint">arXiv:2609.37923</div>
           <h3><a href="https://arxiv.org/abs/2609.37923">EpiCon: Collective Agent Learning through Co-Evolving Multimodal Memory</a></h3>
           <p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Hang Hua,</span> <span class="author">Shaden Alshammari,</span> <span class="author">Rogerio Feris,</span> <span class="author">William T. Freeman,</span> <span class="author">Jiebo Luo</span></p>
           <p class="pub-full-venue">arXiv, 2026</p>
           <div class="pub-links">
-            <a href="https://arxiv.org/pdf/2609.37923">Paper</a>
-            <a href="https://zzzmyyzeng.github.io/EpiCon/">Project</a>
-            <span class="link-placeholder" role="link" aria-disabled="true" title="Code link coming soon">Code</span>
+            <a href="https://arxiv.org/pdf/2609.37923"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
+            <a href="https://zzzmyyzeng.github.io/EpiCon/"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a>
           </div>
         </div>
       </article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/videoargus_teaser.png" alt="VideoArgus teaser" /></div><div class="pub-info"><div class="pub-venue accepted">AAAI 2027</div><h3><a href="https://arxiv.org/abs/2608.05485">VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Zixuan Wang,</span> <span class="author">Yongsheng Yu,</span> <span class="author">Hang Hua,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">AAAI Conference on Artificial Intelligence (AAAI), 2027</p><div class="pub-links"><a href="https://arxiv.org/pdf/2608.05485">Paper</a><a href="https://zzzmyyzeng.github.io/VideoArgus/">Project</a><a href="https://github.com/zzzmyyzeng/VideoArgus">Code</a><a href="https://huggingface.co/datasets/zengziyun/VideoArgusBench">Benchmark</a></div></div></article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/mementogui_teaser.png" alt="MementoGUI teaser" /></div><div class="pub-info"><div class="pub-venue preprint">arXiv:2605.18652</div><h3><a href="https://arxiv.org/abs/2605.18652">MementoGUI: Learning Agentic Multimodal Memory Control for Long-Horizon GUI Agents</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Hang Hua*,</span> <span class="author">Bocheng Zou,</span> <span class="author">Mu Cai,</span> <span class="author">Rogerio Feris,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">arXiv preprint, 2026</p><div class="pub-links"><a href="https://arxiv.org/pdf/2605.18652">Paper</a><a href="https://zzzmyyzeng.github.io/MementoGUI/">Project</a></div></div></article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/aurora_teaser.gif" alt="Aurora teaser" /></div><div class="pub-info"><div class="pub-venue accepted">NeurIPS 2026</div><h3><a href="https://arxiv.org/abs/2605.18748">Aurora: Unified Video Editing with a Tool-Using Agent</a></h3><p class="pub-authors"><span class="author">Yongsheng Yu*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Zhiyuan Xiao,</span> <span class="author">Zhenghong Zhou,</span> <span class="author">Hang Hua,</span> <span class="author">Wei Xiong,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Advances in Neural Information Processing Systems (NeurIPS), 2026</p><div class="pub-links"><a href="https://arxiv.org/pdf/2605.18748">Paper</a><a href="https://yeates.github.io/Aurora-Page">Project</a><a href="https://github.com/yeates/Aurora">Code</a><a href="https://huggingface.co/yeates/aurora-weights">Weights</a><a href="https://huggingface.co/datasets/yeates/aurora-training-data">Dataset</a></div></div></article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/mira_teaser.png" alt="MIRA teaser" /></div><div class="pub-info"><div class="pub-venue accepted">CVPR 2026</div><h3><a href="https://arxiv.org/abs/2511.21087">MIRA: Multimodal Iterative Reasoning Agent for Image Editing</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Hang Hua,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p><div class="pub-links"><a href="https://arxiv.org/pdf/2511.21087">Paper</a><a href="https://zzzmyyzeng.github.io/MIRA/">Project</a></div></div></article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/plaque_teaser.png" alt="Dental plaque detection teaser" /></div><div class="pub-info"><div class="pub-venue accepted">ACM Transactions on Computing for Healthcare 2026</div><h3><a href="https://doi.org/10.1145/3788680">Automated Detection and Quantitative Assessment of Dental Plaque in Intraoral Images</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Junyu Chen,</span> <span class="author">Noha Rashwan,</span> <span class="author">Nisreen Al Jallad,</span> <span class="author">Jin Xiao,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">ACM Transactions on Computing for Healthcare, 2026</p><div class="pub-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3788680">Paper</a></div></div></article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/mmcomposition_teaser.png" alt="MMComposition teaser" /></div><div class="pub-info"><div class="pub-venue accepted">TMLR 2026</div><h3><a href="https://arxiv.org/abs/2410.09733">MMComposition: Revisiting the Compositionality of Pre-trained Vision-Language Models</a></h3><p class="pub-authors"><span class="author">Hang Hua*,</span> <span class="author">Yolo Y. Tang*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Liangliang Cao,</span> <span class="author">Zhengyuan Yang,</span> <span class="author">Hangfeng He,</span> <span class="author">Chenliang Xu,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Transactions on Machine Learning Research (TMLR), 2026</p><div class="pub-links"><a href="https://arxiv.org/pdf/2410.09733">Paper</a><a href="https://hanghuacs.github.io/MMComposition/">Project</a><a href="https://huggingface.co/datasets/MMComposition/MMComposition">Benchmark</a></div></div></article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/mmig_teaser.png" alt="MMIG-Bench teaser" /></div><div class="pub-info"><div class="pub-venue accepted">NeurIPS 2025</div><h3><a href="https://arxiv.org/abs/2505.19415">MMIG-Bench: Towards Comprehensive and Explainable Evaluation of Multi-modal Image Generation Models</a></h3><p class="pub-authors"><span class="author">Hang Hua*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Yizhi Song*,</span> <span class="author">Yunlong Tang,</span> <span class="author">Liu He,</span> <span class="author">Daniel Aliaga,</span> <span class="author">Wei Xiong,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Advances in Neural Information Processing Systems (NeurIPS), 2025</p><div class="pub-links"><a href="https://arxiv.org/pdf/2505.19415">Paper</a><a href="https://hanghuacs.github.io/MMIG-Bench/">Project</a><a href="https://huggingface.co/datasets/hhua2/MMIG-Bench">Benchmark</a></div></div></article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/omnipaint_teaser.gif" alt="OmniPaint teaser" /></div><div class="pub-info"><div class="pub-venue accepted">ICCV 2025</div><h3><a href="https://arxiv.org/abs/2503.08677">OmniPaint: Mastering Object-Oriented Editing via Disentangled Insertion-Removal Inpainting</a></h3><p class="pub-authors"><span class="author">Yongsheng Yu*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Haitian Zheng,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">IEEE/CVF International Conference on Computer Vision (ICCV), 2025</p><div class="pub-links"><a href="https://arxiv.org/pdf/2503.08677">Paper</a><a href="https://www.yongshengyu.com/OmniPaint-Page/">Project</a><a href="https://github.com/yeates/OmniPaint">Code</a><a href="https://huggingface.co/yeates/OmniPaint">Weights</a><a href="https://huggingface.co/datasets/yeates/omnipaint-bench">Dataset</a></div></div></article>
-      <!-- <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/aicaries.png" alt="Dental caries detection teaser" /></div><div class="pub-info"><div class="pub-venue accepted">Quintessence International 2025</div><h3><a href="https://par.nsf.gov/servlets/purl/10580797">Use of Artificial Intelligence to Detect Dental Caries on Intraoral Photos</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Ashwin Ramesh,</span> <span class="author">Jinglong Ruan,</span> <span class="author">Peirong Hao,</span> <span class="author">Nisreen Al Jallad,</span> <span class="author">Hoonji Jang,</span> <span class="author">Oriana Ly-Mapes,</span> <span class="author">Kevin Fiscella,</span> <span class="author">Jin Xiao,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Quintessence International, 2025</p><div class="pub-links"><a href="https://par.nsf.gov/servlets/purl/10580797">Paper</a></div></div></article> -->
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/promptfix_teaser.gif" alt="PromptFix teaser" /></div><div class="pub-info"><div class="pub-venue accepted">NeurIPS 2024</div><h3><a href="https://arxiv.org/abs/2405.16785">PromptFix: You Prompt and We Fix the Photo</a></h3><p class="pub-authors"><span class="author">Yongsheng Yu*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Hang Hua,</span> <span class="author">Jianlong Fu,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Advances in Neural Information Processing Systems (NeurIPS), 2024</p><div class="pub-links"><a href="https://arxiv.org/pdf/2405.16785">Paper</a><a href="https://www.yongshengyu.com/PromptFix-Page/">Project</a><a href="https://github.com/yeates/promptfix">Code</a><a href="https://github.com/yeates/promptfix">Weights</a><a href="https://huggingface.co/datasets/yeates/PromptfixData">Dataset</a></div></div></article>
-      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/videocutler_teaser.gif" alt="VideoCutLER teaser" /></div><div class="pub-info"><div class="pub-venue accepted">CVPR 2024</div><h3><a href="https://arxiv.org/abs/2308.14710">VideoCutLER: Surprisingly Simple Unsupervised Video Instance Segmentation</a></h3><p class="pub-authors"><span class="author">Xudong Wang,</span> <span class="author">Ishan Misra,</span> <span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Rohit Girdhar,</span> <span class="author">Trevor Darrell</span></p><p class="pub-full-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024</p><div class="pub-links"><a href="https://arxiv.org/pdf/2308.14710">Paper</a><a href="https://github.com/facebookresearch/CutLER/tree/main/videocutler">Code</a></div></div></article>
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/mementogui_teaser.png" width="2320" height="1350" alt="MementoGUI teaser" /></div><div class="pub-info"><div class="pub-venue preprint">arXiv:2605.18652</div><h3><a href="https://arxiv.org/abs/2605.18652">MementoGUI: Learning Agentic Multimodal Memory Control for Long-Horizon GUI Agents</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Hang Hua*,</span> <span class="author">Bocheng Zou,</span> <span class="author">Mu Cai,</span> <span class="author">Rogerio Feris,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">arXiv preprint, 2026</p><div class="pub-links"><a href="https://arxiv.org/pdf/2605.18652"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://zzzmyyzeng.github.io/MementoGUI/"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a></div></div></article>
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/mira_teaser.png" width="3588" height="1644" alt="MIRA teaser" /></div><div class="pub-info"><div class="pub-venue accepted">CVPR 2026</div><h3><a href="https://arxiv.org/abs/2511.21087">MIRA: Multimodal Iterative Reasoning Agent for Image Editing</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Hang Hua,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p><div class="pub-links"><a href="https://arxiv.org/pdf/2511.21087"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://zzzmyyzeng.github.io/MIRA/"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a></div></div></article>
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/plaque_teaser.png" width="1854" height="1166" alt="Dental plaque detection teaser" /></div><div class="pub-info"><div class="pub-venue accepted">ACM Transactions on Computing for Healthcare 2026</div><h3><a href="https://doi.org/10.1145/3788680">Automated Detection and Quantitative Assessment of Dental Plaque in Intraoral Images</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Junyu Chen,</span> <span class="author">Noha Rashwan,</span> <span class="author">Nisreen Al Jallad,</span> <span class="author">Jin Xiao,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">ACM Transactions on Computing for Healthcare, 2026</p><div class="pub-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3788680"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a></div></div></article>
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/mmcomposition_teaser.png" width="5286" height="3154" alt="MMComposition teaser" /></div><div class="pub-info"><div class="pub-venue accepted">TMLR 2026</div><h3><a href="https://arxiv.org/abs/2410.09733">MMComposition: Revisiting the Compositionality of Pre-trained Vision-Language Models</a></h3><p class="pub-authors"><span class="author">Hang Hua*,</span> <span class="author">Yolo Y. Tang*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Liangliang Cao,</span> <span class="author">Zhengyuan Yang,</span> <span class="author">Hangfeng He,</span> <span class="author">Chenliang Xu,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Transactions on Machine Learning Research (TMLR), 2026</p><div class="pub-links"><a href="https://arxiv.org/pdf/2410.09733"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://hanghuacs.github.io/MMComposition/"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a><a href="https://huggingface.co/datasets/MMComposition/MMComposition"><svg aria-hidden="true"><use href="#icon-data"/></svg>Benchmark</a></div></div></article>
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/mmig_teaser.png" width="2308" height="1780" alt="MMIG-Bench teaser" /></div><div class="pub-info"><div class="pub-venue accepted">NeurIPS 2025</div><h3><a href="https://arxiv.org/abs/2505.19415">MMIG-Bench: Towards Comprehensive and Explainable Evaluation of Multi-modal Image Generation Models</a></h3><p class="pub-authors"><span class="author">Hang Hua*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Yizhi Song*,</span> <span class="author">Yunlong Tang,</span> <span class="author">Liu He,</span> <span class="author">Daniel Aliaga,</span> <span class="author">Wei Xiong,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Advances in Neural Information Processing Systems (NeurIPS), 2025</p><div class="pub-links"><a href="https://arxiv.org/pdf/2505.19415"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://hanghuacs.github.io/MMIG-Bench/"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a><a href="https://huggingface.co/datasets/hhua2/MMIG-Bench"><svg aria-hidden="true"><use href="#icon-data"/></svg>Benchmark</a></div></div></article>
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/omnipaint_teaser.gif" width="400" height="225" alt="OmniPaint teaser" /></div><div class="pub-info"><div class="pub-venue accepted">ICCV 2025</div><h3><a href="https://arxiv.org/abs/2503.08677">OmniPaint: Mastering Object-Oriented Editing via Disentangled Insertion-Removal Inpainting</a></h3><p class="pub-authors"><span class="author">Yongsheng Yu*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Haitian Zheng,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">IEEE/CVF International Conference on Computer Vision (ICCV), 2025</p><div class="pub-links"><a href="https://arxiv.org/pdf/2503.08677"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://www.yongshengyu.com/OmniPaint-Page/"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a><a href="https://github.com/yeates/OmniPaint"><svg aria-hidden="true"><use href="#icon-code"/></svg>Code</a><a href="https://huggingface.co/yeates/OmniPaint"><svg aria-hidden="true"><use href="#icon-weights"/></svg>Weights</a><a href="https://huggingface.co/datasets/yeates/omnipaint-bench"><svg aria-hidden="true"><use href="#icon-data"/></svg>Dataset</a></div></div></article>
+      <!-- <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/aicaries.png" width="1498" height="1288" alt="Dental caries detection teaser" /></div><div class="pub-info"><div class="pub-venue accepted">Quintessence International 2025</div><h3><a href="https://par.nsf.gov/servlets/purl/10580797">Use of Artificial Intelligence to Detect Dental Caries on Intraoral Photos</a></h3><p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Ashwin Ramesh,</span> <span class="author">Jinglong Ruan,</span> <span class="author">Peirong Hao,</span> <span class="author">Nisreen Al Jallad,</span> <span class="author">Hoonji Jang,</span> <span class="author">Oriana Ly-Mapes,</span> <span class="author">Kevin Fiscella,</span> <span class="author">Jin Xiao,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Quintessence International, 2025</p><div class="pub-links"><a href="https://par.nsf.gov/servlets/purl/10580797"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a></div></div></article> -->
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/promptfix_teaser.gif" width="1469" height="756" alt="PromptFix teaser" /></div><div class="pub-info"><div class="pub-venue accepted">NeurIPS 2024</div><h3><a href="https://arxiv.org/abs/2405.16785">PromptFix: You Prompt and We Fix the Photo</a></h3><p class="pub-authors"><span class="author">Yongsheng Yu*,</span> <span class="author"><strong>Ziyun Zeng*</strong>,</span> <span class="author">Hang Hua,</span> <span class="author">Jianlong Fu,</span> <span class="author">Jiebo Luo</span></p><p class="pub-full-venue">Advances in Neural Information Processing Systems (NeurIPS), 2024</p><div class="pub-links"><a href="https://arxiv.org/pdf/2405.16785"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://www.yongshengyu.com/PromptFix-Page/"><svg aria-hidden="true"><use href="#icon-project"/></svg>Project</a><a href="https://github.com/yeates/promptfix"><svg aria-hidden="true"><use href="#icon-code"/></svg>Code</a><a href="https://github.com/yeates/promptfix"><svg aria-hidden="true"><use href="#icon-weights"/></svg>Weights</a><a href="https://huggingface.co/datasets/yeates/PromptfixData"><svg aria-hidden="true"><use href="#icon-data"/></svg>Dataset</a></div></div></article>
+      <article class="publication"><div class="pub-media"><img loading="lazy" decoding="async" src="assets/videocutler_teaser.gif" width="1080" height="209" alt="VideoCutLER teaser" /></div><div class="pub-info"><div class="pub-venue accepted">CVPR 2024</div><h3><a href="https://arxiv.org/abs/2308.14710">VideoCutLER: Surprisingly Simple Unsupervised Video Instance Segmentation</a></h3><p class="pub-authors"><span class="author">Xudong Wang,</span> <span class="author">Ishan Misra,</span> <span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Rohit Girdhar,</span> <span class="author">Trevor Darrell</span></p><p class="pub-full-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024</p><div class="pub-links"><a href="https://arxiv.org/pdf/2308.14710"><svg aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://github.com/facebookresearch/CutLER/tree/main/videocutler"><svg aria-hidden="true"><use href="#icon-code"/></svg>Code</a></div></div></article>
         </div>
       </div>
       <div class="publication-panel compact-list" id="publications-agents" role="tabpanel" aria-labelledby="tab-agents" tabindex="0" hidden>
@@ -90,7 +162,7 @@
             <span class="pub-venue preprint">arXiv 2026</span>
             <div class="pub-links"><a href="https://arxiv.org/pdf/2609.37923">Paper</a>
             <a href="https://zzzmyyzeng.github.io/EpiCon/">Project</a>
-            <span class="link-placeholder" role="link" aria-disabled="true" title="Code link coming soon">Code</span></div>
+            </div>
           </div>
           <p class="pub-authors"><span class="author"><strong>Ziyun Zeng</strong>,</span> <span class="author">Hang Hua,</span> <span class="author">Shaden Alshammari,</span> <span class="author">Rogerio Feris,</span> <span class="author">William T. Freeman,</span> <span class="author">Jiebo Luo</span></p>
         </article>
@@ -230,33 +302,54 @@
         </article>
       </div>
     </section>
-    <section class="section split-section" id="experience">
-      <div class="section-title"><h2>Experience</h2></div>
+    <section class="section split-section" id="education">
+      <div class="section-title"><h2>Education</h2></div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="item-media"><img class="logo-square logo-meta" src="assets/meta.svg" alt="Meta logo" width="290" height="191" loading="lazy" decoding="async" /></div>
+          <div class="item-media"><img class="logo-tall" src="assets/ur-shield-new.svg" alt="University of Rochester shield" /></div>
           <div>
-            <h3><a href="https://about.meta.com/">Meta</a></h3>
-            <p>Research Intern · New York, NY, US · <time datetime="2026-11">Nov 2026</time> — Present</p>
+            <h3><a href="https://www.rochester.edu/">University of Rochester</a></h3>
+            <p>Ph.D. in Computer Science</p>
+            <time>2025 — Present</time>
+            <p class="advisor">Advisor: <a href="https://www.cs.rochester.edu/u/jluo/">Jiebo Luo</a></p>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="item-media"><img class="logo-square logo-mit-ibm" src="assets/mit-ibm-computing.png" alt="MIT-IBM Computing Research Lab logo" width="400" height="400" /></div>
+          <div class="item-media"><img class="logo-tall" src="assets/ur-shield-new.svg" alt="University of Rochester shield" /></div>
           <div>
-            <h3><a href="https://mitibm.mit.edu/">MIT-IBM Computing Research Lab</a></h3>
-            <p>Research Intern · Cambridge, MA, US · <time>May 2026 — Aug 2026</time></p>
+            <h3><a href="https://www.rochester.edu/">University of Rochester</a></h3>
+            <p>M.S. in Computer Science</p>
+            <time>2023 — 2025</time>
+            <p class="advisor">Advisor: <a href="https://www.cs.rochester.edu/u/jluo/">Jiebo Luo</a></p>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="item-media"><img class="logo-square logo-hidream" src="assets/hidream.png" alt="HiDream.ai logo" width="200" height="200" loading="lazy" decoding="async" /></div>
+          <div class="item-media"><img class="logo-square" src="assets/ucb.svg" alt="University of California, Berkeley logo" /></div>
           <div>
-            <h3><a href="https://www.hidream.ai/">HiDream.ai</a></h3>
-            <p>Research Intern · Shanghai, CN · <time>May 2025 — Aug 2025</time></p>
+            <h3><a href="https://www.berkeley.edu/">University of California, Berkeley</a></h3>
+            <p>Visiting Student</p>
+            <time>2022 — 2023</time>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="item-media"><img class="logo-square" src="assets/shanghaitech.svg" alt="ShanghaiTech University logo" /></div>
+          <div>
+            <h3><a href="https://shanghaitech.edu.cn/">ShanghaiTech University</a></h3>
+            <p>B.Eng. in Computer Science</p>
+            <time>2019 — 2023</time>
           </div>
         </div>
       </div>
     </section>
-    <section class="section split-section" id="education"><div class="section-title"><h2>Education</h2></div><div class="timeline"><div class="timeline-item"><div class="item-media"><img class="logo-tall" src="assets/ur-shield-new.svg" alt="University of Rochester shield" /></div><div><h3><a href="https://www.rochester.edu/">University of Rochester</a></h3><p>Ph.D. in Computer Science · <time>2025 — Present</time></p><p class="advisor">Advisor: <a href="https://www.cs.rochester.edu/u/jluo/">Jiebo Luo</a></p></div></div><div class="timeline-item"><div class="item-media"><img class="logo-tall" src="assets/ur-shield-new.svg" alt="University of Rochester shield" /></div><div><h3><a href="https://www.rochester.edu/">University of Rochester</a></h3><p>M.S. in Computer Science · <time>2023 — 2025</time></p><p class="advisor">Advisor: <a href="https://www.cs.rochester.edu/u/jluo/">Jiebo Luo</a></p></div></div><div class="timeline-item"><div class="item-media"><img class="logo-square" src="assets/ucb.svg" alt="University of California, Berkeley logo" /></div><div><h3><a href="https://www.berkeley.edu/">University of California, Berkeley</a></h3><p>Visiting Student · <time>2022 — 2023</time></p></div></div><div class="timeline-item"><div class="item-media"><img class="logo-square" src="assets/shanghaitech.svg" alt="ShanghaiTech University logo" /></div><div><h3><a href="https://shanghaitech.edu.cn/">ShanghaiTech University</a></h3><p>B.Eng. in Computer Science · <time>2019 — 2023</time></p></div></div></div></section>
+    <section class="section" id="service" aria-labelledby="service-title">
+      <div class="section-title"><h2 id="service-title">Service</h2></div>
+      <dl class="service-list">
+        <dt>Conference Reviewer</dt>
+        <dd><span>ICLR 2025–2027</span> · <span>NeurIPS 2026</span> · <span>AAAI 2027</span> · <span>CVPR 2027</span></dd>
+        <dt>Journal Reviewer</dt>
+        <dd>IEEE Transactions on Image Processing</dd>
+      </dl>
+    </section>
   </main>
   <footer class="footer section"><p>© 2026 Ziyun Zeng</p></footer>
   <script src="script.js"></script>
