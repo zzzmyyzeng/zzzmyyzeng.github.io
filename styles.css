@@ -64,16 +64,16 @@ img { display: block; max-width: 100%; }
 
 .intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 32%;
+  grid-template-columns: minmax(0, 1fr) 27%;
   align-items: center;
-  gap: 4%;
+  gap: 3%;
   padding-block: 46px 32px;
 }
 .intro-copy { position: relative; z-index: 1; }
 h1, h2 { margin: 0; font-family: var(--serif); line-height: 1.06; font-weight: 460; letter-spacing: -.04em; }
 h1 { font-size: clamp(3rem, 5vw, 3.875rem); }
-.bio, .research-focus { color: var(--text); font-size: 1.125rem; line-height: 1.8; }
-.bio { max-width: 625px; margin: 15px 0 0; text-wrap: pretty; }
+.bio, .research-focus { color: var(--text); font-size: clamp(1rem, 1.7vw, 1.125rem); line-height: 1.8; }
+.bio { margin: 15px 0 0; text-wrap: balance; }
 .bio a { font-weight: 620; }
 .bio a, .advisor a { white-space: nowrap; }
 .research-focus { margin: 11px 0 25px; text-wrap: balance; }
@@ -97,7 +97,7 @@ h1 { font-size: clamp(3rem, 5vw, 3.875rem); }
 .social-button:hover { color: var(--accent); border-color: #b9b4ee; transform: translateY(-2px); }
 .social-button:first-child { background: var(--ink); color: white; border-color: transparent; }
 .social-button:first-child:hover { background: var(--accent); }
-.photo-wrap { width: min(80%, 256px); justify-self: center; }
+.photo-wrap { width: min(95%, 256px); justify-self: center; }
 .photo-toggle {
   position: relative;
   display: block;
@@ -249,9 +249,6 @@ h3 a:hover { color: var(--accent); }
 
 @media (max-width: 960px) {
   .section { width: calc(100% - 60px); }
-  .intro { gap: 3%; grid-template-columns: minmax(0, 1fr) 30%; }
-  .bio, .research-focus { font-size: 1.05rem; }
-  .photo-wrap { width: 88%; }
   .publication-tabs { gap: 7px 18px; }
   .publication-tabs button { font-size: .92rem; padding-bottom: 8px; }
   .publication { grid-template-columns: 36% minmax(0, 1fr); }
@@ -266,14 +263,17 @@ h3 a:hover { color: var(--accent); }
   .topbar a::after { bottom: 9px; }
   .section { width: min(570px, calc(100% - 40px)); padding-block: 24px; }
   .intro { grid-template-columns: 1fr; gap: 24px; padding-block: 26px 24px; }
-  .research-goal { font-size: 1rem; margin-bottom: 16px; }
+  .research-goal { font-size: 1rem; line-height: 1.55; text-wrap: balance; margin-bottom: 15px; }
+  .agent-diagram { grid-template-columns: minmax(0, 1fr); }
+  .agent-diagram picture { mask-image: linear-gradient(black 88%, transparent); }
   .agent-diagram img { aspect-ratio: 10 / 3; }
-  .agent-loop { grid-area: 2 / 1; padding: 12px 0 16px; font-size: clamp(.8rem, 3.85vw, 1rem); }
-  .agent-loop h3 { margin-bottom: .4em; }
+  .agent-loop { grid-area: 2 / 1; padding: 10px 14px 15px; font-size: clamp(.875rem, 3.85vw, 1rem); }
+  .agent-loop h3 { font-size: clamp(1rem, 4.7vw, 1.25rem); margin-bottom: .5em; text-wrap: balance; }
+  .agent-feedback { font-size: max(.8125rem, .86em); }
   .photo-wrap { width: 154px; grid-row: 1; }
   .intro h1 { text-align: center; font-size: 2.85rem; }
   .bio, .research-focus { font-size: 1rem; line-height: 1.72; }
-  .bio { margin-top: 12px; }
+  .bio { margin-top: 12px; text-wrap: pretty; }
   .research-focus { margin-bottom: 20px; }
   .links { justify-content: center; gap: 7px; }
   .social-button { padding: 7px 11px; gap: 5px; min-height: 39px; font-size: .85rem; }
@@ -304,10 +304,25 @@ h3 a:hover { color: var(--accent); }
   .timeline p, .timeline time { font-size: .96rem; }
   .item-media { height: 88px; }
   .item-media img { width: 70px; height: 70px; }
-  .item-media .logo-mit-ibm { width: 78px; height: auto; }
-  .item-media .logo-meta { width: 68px; }
-  .item-media .logo-hidream { width: 48px; }
   .timeline { gap: 24px; }
+
+  #research { padding-bottom: 20px; }
+  #experience { padding-top: 20px; }
+  #experience .section-title { margin-bottom: 21px; }
+  #experience .timeline { gap: 30px; }
+  #experience .timeline-item { grid-template-columns: clamp(54px, 16vw, 72px) minmax(0, 1fr); gap: 14px; }
+  #experience .item-media, #experience .item-media img { height: auto; }
+  #experience .logo-meta { width: 96%; }
+  #experience .logo-mit-ibm { width: 116%; max-width: none; flex-shrink: 0; }
+  #experience .logo-hidream { width: 71%; }
+  #experience h3 { font-size: clamp(1rem, 4.5vw, 1.15rem); line-height: 1.3; text-wrap: balance; }
+  #experience p { font-size: .925rem; line-height: 1.5; }
+  #experience time { display: block; margin-top: 2px; font-size: .875rem; line-height: 1.5; }
+  #experience .location { white-space: nowrap; }
+}
+@media (max-width: 355px) {
+  #experience .location { display: block; }
+  #experience .location span { display: none; }
 }
 @media (max-width: 420px) {
   .topbar nav { justify-content: safe center; overflow-x: auto; scrollbar-width: none; padding-inline: 6px; gap: 2vw; }
