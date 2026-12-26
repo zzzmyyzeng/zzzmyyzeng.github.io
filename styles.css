@@ -234,7 +234,9 @@ h3 a:hover { color: var(--accent); }
 .timeline-item p, .timeline-item h3 { grid-column: 1; }
 .timeline h3 { font-size: 1.3rem; }
 .timeline p, .timeline time, .internship-date { margin: 0; color: var(--text); font-size: 1.0625rem; }
-.timeline time, .internship-date { grid-area: 1 / 2; font-variant-numeric: tabular-nums; color: var(--muted); }
+.timeline time, .internship-date { font-variant-numeric: tabular-nums; color: var(--muted); }
+#education time { grid-area: 1 / 2; }
+#experience time, .internship-date { grid-area: 2 / 2; white-space: nowrap; }
 .internships {
   grid-column: 1 / -1;
   list-style: none;
@@ -242,9 +244,8 @@ h3 a:hover { color: var(--accent); }
   padding: 0 0 0 1.25rem;
   --marker-y: .875rem;
 }
-.internships li { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: baseline; }
+.internships li { position: relative; display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: baseline; }
 .internships .team-name { grid-area: 1 / 1; font-size: 1.08rem; font-weight: 700; letter-spacing: -.02em; }
-.internships p { grid-column: 1 / -1; }
 .internships li:not(:last-child) { padding-bottom: 13px; }
 .internships li::before, .internships li:not(:last-child)::after {
   content: "";
